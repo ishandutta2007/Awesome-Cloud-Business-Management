@@ -5,26 +5,17 @@
 
 
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Business-Management?style=flat-square&logo=github&color=gold" alt="Stars"/>
+  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Business-Management?style=flat-square&logo=github&color=blue" alt="Forks"/>
+  <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Cloud-Business-Management?style=flat-square&logo=github&color=green" alt="Issues"/>
+  <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Cloud-Business-Management?style=flat-square&color=orange" alt="License"/>
+  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square&logo=github" alt="PRs Welcome"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square" /></a>
+</p>
 
-<div align="center">
-
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
-
-</div>
 
 
 
